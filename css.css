@@ -1,0 +1,172 @@
+/* ======================
+   Base (MOBILE FIRST)
+   ====================== */
+
+body {
+    font-family: "degular-variable", sans-serif;
+    font-variation-settings: "ital"0, "wght"600, "opsz"60;
+    margin: 4vh;
+    padding: 0;
+    background-color: black;
+}
+
+.logo {
+    font-size: 5vw;
+    text-align: center;
+    color: white;
+}
+
+
+.textgran {
+    font-size: 18vw;
+    line-height: 1;
+    text-align: center;
+    color: white;
+}
+
+
+.variable {
+    display: inline-block;
+    font-variation-settings: "wght"200;
+    animation: variablePulse 1.2s linear infinite alternate;
+    color: white;
+}
+
+@keyframes variablePulse {
+    0% {
+        font-variation-settings: "wght"200;
+    }
+
+    100% {
+        font-variation-settings: "wght"800;
+    }
+}
+
+.neutral {
+    font-variation-settings: "ital"1, "wght"300;
+    color: white;
+}
+
+
+.subtitol {
+    font-size: 4vw;
+    margin-top: -10vw;
+    margin-bottom: 10vw;
+    /* sin negativo para que no se solape en móvil */
+    font-variation-settings: "wght"300;
+    text-align: center;
+    color: white;
+}
+
+.hero {
+    margin-top: 0;
+    color: white;
+}
+
+
+.fotoulls {
+    width: 56vw;
+    height: auto;
+    display: block;
+    animation: breathe 1s ease-in-out infinite alternate;
+    margin-left: auto;   /* <-- centrado horizontal */
+  margin-right: auto;
+    position: relative; 
+      z-index: 1;
+    
+}
+
+@keyframes breathe {
+    0% {
+        transform: scale(1);
+    }
+
+    100% {
+        transform: scale(1.1);
+    }
+}
+
+
+.buy {
+    background-color: white;
+    color: black;
+    border: none;
+    font-family: "degular-variable", sans-serif;
+    font-variation-settings: "wght"800;
+    letter-spacing: 0.02em;
+    border-radius: 999px;
+    transform: rotate(-12deg);
+    cursor: pointer;
+    transition: transform .25s ease, background .25s ease;
+
+    /* móvil: botón en el flujo y centrado bajo los ojos */
+    position: static;
+    display: block;
+    margin-left: auto;   /* <-- centrado horizontal */
+  margin-right: auto;
+    padding: 0.35em 1.1em;
+    font-size: 20vw;
+}
+
+.buy:hover {
+    background: #000;
+    transform: rotate(-12deg) scale(1.03);
+}
+
+
+
+/* ======================
+   Desktop (≥960px)
+   — recupera EXACTAMENTE tu layout original —
+   ====================== */
+@media screen and (min-width: 960px) {
+    body {
+        margin: 6vh;
+        color: white;
+    }
+
+    .logo {
+        font-size: 2vw;
+        text-align: center;
+        color: white;
+    }
+
+    .textgran {
+        font-size: 10vw;
+        text-align: center;
+        color: white;
+    }
+
+    .subtitol {
+        font-size: 2.5vw;
+        margin-top: -6vw;
+        text-align: center;
+        color: white;
+       
+    }
+
+    .hero {
+        margin-top: -5vw;
+    }
+
+    .fotoulls {
+        width: 10vw;
+        position: relative;
+        top: -13vh;
+        left: -10vw;
+        z-index: 1;
+        
+    }
+
+
+    .buy {
+        position: absolute;
+        left: 50%;
+        top: 70%;
+        left: 43%;
+        font-size: 8vw;
+        padding: 0.2em 0.7em;
+        margin: 0;
+        /* ya no usamos auto */
+    }
+}
